@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+
+html,
+body {
+    scroll-behavior: auto;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-text,
+.hero-image {
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+.hero-text {
+    transform: translateX(-200px);
+}
+
+.hero-image {
+    transform: translateX(200px);
+}
+
+@keyframes heroText {
+    from {
+        opacity: 0;
+        transform: translateX(-200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes heroImage {
+    from {
+        opacity: 0;
+        transform: translateX(200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hero-text.animate {
+    animation: heroText 1s ease-out forwards;
+}
+
+.hero-image.animate {
+    animation: heroImage 1s ease-out forwards;
+}
+
+/* ---------- About Section ---------- */
+.about-image,
+.about-text {
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+.about-image {
+    transform: translateY(24px);
+}
+
+.about-text {
+    transform: translateY(-24px);
+}
+
+@media (min-width: 768px) {
+    .about-image {
+        transform: translateX(-300px);
+    }
+
+    .about-text {
+        transform: translateX(300px);
+    }
+}
+
+@keyframes aboutImage {
+    from {
+        opacity: 0;
+        transform: translateX(-300px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes aboutText {
+    from {
+        opacity: 0;
+        transform: translateX(300px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.about-image.animate {
+    animation: aboutImageMobile 1s ease-out forwards;
+}
+
+.about-text.animate {
+    animation: aboutTextMobile 1s ease-out forwards;
+}
+
+@keyframes aboutImageMobile {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aboutTextMobile {
+    from {
+        opacity: 0;
+        transform: translateY(-24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (min-width: 768px) {
+    .about-image.animate {
+        animation-name: aboutImage;
+    }
+
+    .about-text.animate {
+        animation-name: aboutText;
+    }
+}
