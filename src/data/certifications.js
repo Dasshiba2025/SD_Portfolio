@@ -1,7 +1,7 @@
 export const certifications = [
     {
         id: "cert-1",
-        image:"/certifications/internship_certificate.jpeg",
+        image:"certifications/internship_certificate.jpeg",
         title: "Internship Completion Certificate",
         issuer: "Generation Next",
         issueDate: "April 2026",
@@ -9,7 +9,7 @@ export const certifications = [
     },
     {
         id: "cert-2",
-        image: "/certifications/BAPM-certificate.png",
+        image: "certifications/BAPM-certificate.png",
         title: "Business Analysis & Process Management",
         issuer: "Coursera",
         issueDate: "Aug 2026",
@@ -17,7 +17,7 @@ export const certifications = [
     },
     {
         id: "cert-2",
-        image: "/certifications/AI-certificate.png",
+        image: "certifications/AI-certificate.png",
         title: "Introduction to Artificial Intelligence",
         issuer: "IBM Skills Build",
         issueDate: "Jan 2025",
@@ -25,7 +25,7 @@ export const certifications = [
     },
     {
         id: "cert-2",
-        image: "/certifications/EC-certificate.png",
+        image: "certifications/EC-certificate.png",
         title: "Elocution Competition On Indian Knowledge System",
         issuer: "SPU (Sardar Patel University)",
         issueDate: "Aug 2025",
